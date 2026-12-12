@@ -1,5 +1,7 @@
 # OpenOSC Mobile Support
 
+> **Questions about this repository?** Join [Server of Smokkelaar](https://discord.gg/XTkCwmTa97) and use `#openosc`. Dutch and English are welcome.
+
 Help for **OpenOSC Mobile** on iPhone and iPad (iOS/iPadOS 17 or later).
 
 Use this page for setup and troubleshooting, or read the [Privacy Policy](PRIVACY.md).
